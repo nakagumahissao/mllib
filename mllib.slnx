@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="mllib/mllib.vcxproj" Id="f2fa5881-cea4-41ec-a33f-f7bb6e4297eb" />
+</Solution>
